@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Theme Toggle -->
+    <div class="top-bar">
+        <h1>Image Gallery</h1>
+        <button id="themeToggle">🌙 Dark Mode</button>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="city">City</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="people">People</button>
+        <button class="filter-btn" data-filter="favourites">⭐ Favourites</button>
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery" id="gallery">
+        <!-- City -->
+        <div class="gallery-item city">
+            <img src="images/city1.JPEG" alt="City">
+        </div>
+        <div class="gallery-item city">
+            <img src="images/city2.JPEG" alt="City">
+        </div>
+        <div class="gallery-item city">
+            <img src="images/city3.JPEG" alt="City">
+        </div>
+
+        <!-- Nature -->
+        <div class="gallery-item nature">
+            <img src="images/nature1.JPEG" alt="Nature">
+        </div>
+        <div class="gallery-item nature">
+            <img src="images/nature2.WEBP" alt="Nature">
+        </div>
+        <div class="gallery-item nature">
+            <img src="images/nature3.WEBP" alt="Nature">
+        </div>
+
+        <!-- People -->
+        <div class="gallery-item people">
+            <img src="images/people1.JPEG" alt="People">
+        </div>
+        <div class="gallery-item people">
+            <img src="images/people2.JPEG" alt="People">
+        </div>
+        <div class="gallery-item people">
+            <img src="images/people3.WEBP" alt="People">
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="close" id="closeLightbox">&times;</span>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="">
+
+        <!-- Save Button in Lightbox -->
+        <button class="save-btn" id="saveBtn">⭐ Save to Favourites</button>
+
+        <div class="nav-btns">
+            <span class="prev" id="prevBtn">&#10094;</span>
+            <span class="next" id="nextBtn">&#10095;</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
